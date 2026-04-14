@@ -48,3 +48,18 @@ class TestStack(unittest.TestCase):
         """
         self.assertEqual(self.stack_obj.is_empty(), True)
 
+    def test_04_01_if_full(self):
+        for i in range(4):
+            """
+            Тест для проверки, является ли стек полностью заполненным
+            Стек данных полностью заполнен данными
+            """
+            self.stack_obj.push(i)
+        self.assertEqual(self.stack_obj.is_full(), True)
+
+    def test_04_02_if_full(self):
+        """
+        Тест для проверки, является ли стек полностью заполненным
+        Стек данных пуст
+        """
+        self.assertEqual(self.stack_obj.is_full(), False)
