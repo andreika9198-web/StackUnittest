@@ -1,4 +1,2 @@
-requests
 pytest
 coverage
-pytest-cov
