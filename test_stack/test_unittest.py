@@ -90,3 +90,13 @@ class TestStack(unittest.TestCase):
         for i in range(4):
             self.stack_obj.push(i)
         self.assertEqual(self.stack_obj.size_stack(), 4)
+
+    def test_08_01_counter_int(self):
+        """
+         Тест для подсчета количество целых чисел в стеке
+        """
+        self.stack_obj.push(1)
+        self.stack_obj.push('str')
+        self.stack_obj.push(2)
+        self.stack_obj.push('str')
+        self.assertEqual(self.stack_obj.counter_int(), 2)
