@@ -72,3 +72,13 @@ class TestStack(unittest.TestCase):
         for i in range(4):
             self.stack_obj.push(i)
         self.assertEqual(self.stack_obj.clear_stack(), None)
+
+    def test_06_01_get_data(self):
+        """
+        Тест для проверки возращение данных по индексу, и проверка
+        находиться ли индекс в не диапазона
+        """
+        for i in range(4):
+            self.stack_obj.push(i)
+        self.assertEqual(self.stack_obj.get_data(0),3)
+        self.assertEqual(self.stack_obj.get_data(4), "Out of range")
