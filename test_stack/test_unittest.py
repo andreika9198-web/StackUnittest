@@ -30,4 +30,21 @@ class TestStack(unittest.TestCase):
         self.assertEqual(self.stack_obj.top.data, 2)
 
     def test_02_2_pop(self):
+        """
+        #Тест для удаления элемента из пустого стека
+        """
         self.assertEqual(self.stack_obj.pop(), "Стэк пуст")
+
+    def test_03_1_is_empty(self):
+        """
+        Тест для проверки, является ли стек пустым. Стек заполнен данными
+        """
+        self.stack_obj.push(1)
+        self.assertEqual(self.stack_obj.is_empty(), False)
+
+    def test_03_2_is_empty(self):
+        """
+        Тест для проверки, является ли стек пустым. Стек данных пуст
+        """
+        self.assertEqual(self.stack_obj.is_empty(), True)
+
