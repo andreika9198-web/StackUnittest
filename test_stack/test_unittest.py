@@ -82,3 +82,11 @@ class TestStack(unittest.TestCase):
             self.stack_obj.push(i)
         self.assertEqual(self.stack_obj.get_data(0),3)
         self.assertEqual(self.stack_obj.get_data(4), "Out of range")
+
+    def test_07_01_size_stack(self):
+        """
+        Тест для подсчета количество элементов в стеке
+        """
+        for i in range(4):
+            self.stack_obj.push(i)
+        self.assertEqual(self.stack_obj.size_stack(), 4)
