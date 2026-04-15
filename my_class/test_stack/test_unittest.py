@@ -1,6 +1,6 @@
 import unittest
 
-from main.Stack import Stack
+from ..Stack import Stack
 class TestStack(unittest.TestCase):
     def setUp(self):
        self.stack_obj = Stack(stack_size=4)
